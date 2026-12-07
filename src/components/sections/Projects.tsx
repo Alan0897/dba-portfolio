@@ -4,7 +4,7 @@ import { Card, CardContent, CardFooter } from '@/components/ui/Card';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { projects, projectCategories } from '@/data/projects';
-import { cn } from '@/lib/utils';
+import { assetUrl, cn } from '@/lib/utils';
 import type { Project, ProjectCategory } from '@/types';
 
 const categoryIcons: Record<ProjectCategory, React.ReactNode> = {
@@ -169,7 +169,7 @@ function ProjectCard({ project }: { project: Project }) {
       <div className="relative aspect-video overflow-hidden bg-slate-900">
         {project.thumbnail ? (
           <img
-            src={project.thumbnail}
+            src={assetUrl(project.thumbnail)}
             alt={project.title}
             className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
             loading="lazy"

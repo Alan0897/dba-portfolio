@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/Button';
 import { profile } from '@/data/profile';
-import { cn } from '@/lib/utils';
+import { assetUrl, cn } from '@/lib/utils';
 
 const socialIcons: Record<string, React.ReactNode> = {
   github: (
@@ -38,7 +38,11 @@ export function Hero() {
       aria-labelledby="hero-title"
     >
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent" aria-hidden="true" />
-      <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-5" aria-hidden="true" />
+      <div
+        className="absolute inset-0 opacity-5"
+        style={{ backgroundImage: `url(${assetUrl('/grid.svg')})` }}
+        aria-hidden="true"
+      />
 
       <div className="container-custom relative z-10 py-16 lg:py-28">
         <div className="max-w-4xl mx-auto text-center">
@@ -46,7 +50,7 @@ export function Hero() {
             <div className="relative w-32 h-32 sm:w-40 sm:h-40">
               <div className="absolute inset-0 rounded-full bg-gradient-to-br from-primary/25 to-primary/5 blur-2xl animate-pulse" aria-hidden="true" />
               <img
-                src={profile.avatar}
+                src={assetUrl(profile.avatar)}
                 alt={`${profile.name} 頭像`}
                 className="relative w-full h-full rounded-full object-cover border-4 border-border shadow-2xl shadow-primary/10 bg-slate-900"
                 loading="eager"

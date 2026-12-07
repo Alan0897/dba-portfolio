@@ -4,7 +4,7 @@ import { Badge } from '@/components/ui/Badge';
 import { Card } from '@/components/ui/Card';
 import { profile } from '@/data/profile';
 import { skills, levelColors } from '@/data/skills';
-import { cn } from '@/lib/utils';
+import { assetUrl, cn } from '@/lib/utils';
 
 const statusDotColors = {
   green: 'bg-green-500',
@@ -80,7 +80,7 @@ export function About() {
           <Card variant="elevated" padding="lg" className="sticky top-24">
             <div className="text-center mb-6">
               <img
-                src={profile.avatar}
+                src={assetUrl(profile.avatar)}
                 alt={`${profile.name} 頭像`}
                 className="w-20 h-20 mx-auto mb-4 rounded-full object-cover border-2 border-border bg-slate-900"
               />

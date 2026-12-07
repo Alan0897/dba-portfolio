@@ -97,7 +97,7 @@ export const contactConfig: ContactConfig = {
 export const siteConfig = {
   name: `${profile.name} - DBA 個人簡介`,
   description: '張詠皓 (Alan) 的 DBA 個人簡介與目標藍圖，聚焦資料庫高可用架構、SQL 效能調校與自動化維運。',
-  url: 'https://alan0897.github.io',
+  url: 'https://alan0897.github.io/dba-portfolio/',
   ogImage: '/og-image.jpg',
   keywords: [
     '張詠皓',
