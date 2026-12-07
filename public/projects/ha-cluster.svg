@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0f172a"/>
+  <rect x="40" y="40" width="720" height="370" rx="20" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <rect x="315" y="75" width="170" height="60" rx="12" fill="#2563eb" fill-opacity="0.25" stroke="#60a5fa" stroke-width="2"/>
+  <text x="400" y="111" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="middle">HAProxy / VIP</text>
+  <line x1="400" y1="135" x2="210" y2="210" stroke="#60a5fa" stroke-width="2.5"/>
+  <line x1="400" y1="135" x2="400" y2="210" stroke="#60a5fa" stroke-width="2.5"/>
+  <line x1="400" y1="135" x2="590" y2="210" stroke="#60a5fa" stroke-width="2.5"/>
+  <rect x="125" y="210" width="170" height="90" rx="12" fill="#10b981" fill-opacity="0.2" stroke="#34d399" stroke-width="2"/>
+  <text x="210" y="250" fill="#ecfdf5" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Primary Node</text>
+  <text x="210" y="276" fill="#6ee7b7" font-family="monospace" font-size="13" text-anchor="middle">PostgreSQL + Patroni</text>
+  <rect x="315" y="210" width="170" height="90" rx="12" fill="#3b82f6" fill-opacity="0.18" stroke="#60a5fa" stroke-width="2"/>
+  <text x="400" y="250" fill="#eff6ff" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Standby Sync</text>
+  <text x="400" y="276" fill="#93c5fd" font-family="monospace" font-size="13" text-anchor="middle">Streaming Rep</text>
+  <rect x="505" y="210" width="170" height="90" rx="12" fill="#3b82f6" fill-opacity="0.18" stroke="#60a5fa" stroke-width="2"/>
+  <text x="590" y="250" fill="#eff6ff" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Standby DR</text>
+  <text x="590" y="276" fill="#93c5fd" font-family="monospace" font-size="13" text-anchor="middle">pgBackRest PITR</text>
+  <rect x="210" y="330" width="380" height="44" rx="10" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+  <text x="400" y="357" fill="#cbd5e1" font-family="monospace" font-size="14" text-anchor="middle">etcd Quorum • RTO &lt; 30s • SLA 99.99%</text>
+</svg>

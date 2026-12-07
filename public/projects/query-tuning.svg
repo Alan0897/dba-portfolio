@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0f172a"/>
+  <rect x="40" y="40" width="720" height="370" rx="20" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <text x="80" y="95" fill="#93c5fd" font-family="monospace" font-size="16" font-weight="700">SQL PERFORMANCE TUNING &amp; INDEX DESIGN</text>
+  <rect x="80" y="125" width="300" height="190" rx="12" fill="#7f1d1d" fill-opacity="0.25" stroke="#f87171" stroke-width="2"/>
+  <text x="230" y="165" fill="#fecaca" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Before Optimization</text>
+  <text x="230" y="210" fill="#fca5a5" font-family="monospace" font-size="28" font-weight="700" text-anchor="middle">1,800 ms</text>
+  <text x="230" y="248" fill="#fca5a5" font-family="monospace" font-size="14" text-anchor="middle">Full Table Scan • CPU 88%</text>
+  <text x="230" y="278" fill="#fca5a5" font-family="monospace" font-size="13" text-anchor="middle">Lock Wait &amp; Temp Files</text>
+  <path d="M395 220h40m0 0l-12-12m12 12l-12 12" stroke="#34d399" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="450" y="125" width="270" height="190" rx="12" fill="#065f46" fill-opacity="0.3" stroke="#34d399" stroke-width="2"/>
+  <text x="585" y="165" fill="#d1fae5" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="middle">After Optimization</text>
+  <text x="585" y="210" fill="#6ee7b7" font-family="monospace" font-size="28" font-weight="700" text-anchor="middle">45 ms</text>
+  <text x="585" y="248" fill="#a7f3d0" font-family="monospace" font-size="14" text-anchor="middle">Covering Index • CPU 32%</text>
+  <text x="585" y="278" fill="#a7f3d0" font-family="monospace" font-size="13" text-anchor="middle">ProxySQL R/W Split • 3x QPS</text>
+  <rect x="80" y="340" width="640" height="40" rx="8" fill="#0f172a" stroke="#475569"/>
+  <text x="400" y="365" fill="#cbd5e1" font-family="monospace" font-size="14" text-anchor="middle">EXPLAIN ANALYZE • Composite Index • Partition Pruning</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0f172a"/>
+  <rect x="40" y="40" width="720" height="370" rx="20" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <text x="80" y="95" fill="#fbbf24" font-family="monospace" font-size="16" font-weight="700">OBSERVABILITY &amp; AUTOMATED DR VERIFICATION</text>
+  <rect x="80" y="130" width="195" height="120" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="2"/>
+  <text x="177" y="175" fill="#93c5fd" font-family="monospace" font-size="14" text-anchor="middle">DB Connections</text>
+  <text x="177" y="212" fill="#ffffff" font-family="monospace" font-size="24" font-weight="700" text-anchor="middle">42% Active</text>
+  <rect x="302" y="130" width="195" height="120" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+  <text x="400" y="175" fill="#6ee7b7" font-family="monospace" font-size="14" text-anchor="middle">Replication Lag</text>
+  <text x="400" y="212" fill="#ffffff" font-family="monospace" font-size="24" font-weight="700" text-anchor="middle">12 ms</text>
+  <rect x="525" y="130" width="195" height="120" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/>
+  <text x="622" y="175" fill="#fcd34d" font-family="monospace" font-size="14" text-anchor="middle">Backup Verify</text>
+  <text x="622" y="212" fill="#ffffff" font-family="monospace" font-size="24" font-weight="700" text-anchor="middle">100% PASS</text>
+  <path d="M90 340 Q180 280 270 315 T450 300 T630 285 L710 295" stroke="#38bdf8" stroke-width="3" fill="none"/>
+  <text x="80" y="375" fill="#94a3b8" font-family="monospace" font-size="13">Prometheus • Grafana • PMM • Automated Weekly Restore Drill</text>
+</svg>
